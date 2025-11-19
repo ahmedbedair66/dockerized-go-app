@@ -8,4 +8,4 @@ You can pull the image directly from Docker Hub:
 
 ## How to run
 ```bash
-docker run -p 8080:8080 soma987/dockerized-go-app:v1
+docker run -p 8080:8080 soma987/dockerized-go-app:v1.
